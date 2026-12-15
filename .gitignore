@@ -1,0 +1,5 @@
+﻿uv-cache-git/
+__pycache__/
+*.pyc
+.venv/
+*.zip
